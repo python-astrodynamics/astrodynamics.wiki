@@ -58,3 +58,5 @@ Retort:
 ## Notes
 
 Regarding the change of reference frame, it may not have sense for some types of `State`. The most obvious case are the classical Keplerian elements, which are only valid in a body-centered inertial frame. In fact, this might be sensible only for cartesian position-velocity vectors.
+
+I think we can reject frames that aren't pseudo-inertial, in this case, allowing user to provide any pseudo-inertial frame.
