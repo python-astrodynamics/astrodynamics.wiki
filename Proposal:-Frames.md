@@ -37,3 +37,10 @@ Cons:
 * `__repr__` won't be very helpful if the user prints. I think the best option may be to allow `__repr__` to call the factory and show the frame information, e.g. as `FrameProxy<name='GCRF', translation=...>`. I don't think this would cause any problems, except maybe when trying to build documentation if source data is missing? In this case the `__repr__` could be failable by making failed `Frame` initialisation adhere to a specific exception.
 
 [orekit-frames]: https://www.orekit.org/forge/projects/orekit/wiki/Frames
+
+## Frames and their Transformations
+
+Hopefully can make some use of the IAU SOFA (Standards of Fundamental Astronomy) libraries via [liberfa/erfa][erfa]. AstroPy have a currently-private Python wrapper in `astropy._erfa`. The SOFA library manual can be [found here][sofa-manual]. For example, should we use `eraBi00` to load the constants for the EME2000 ↔︎ GCRF transformation or just duplicate them in `astrodynamics`?
+
+[erfa]: https://github.com/liberfa/erfa
+[sofa-manual]: http://www.iausofa.org/2008_0301/sofa/manual.pdf
