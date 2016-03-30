@@ -44,3 +44,44 @@ Hopefully can make some use of the IAU SOFA (Standards of Fundamental Astronomy)
 
 [erfa]: https://github.com/liberfa/erfa
 [sofa-manual]: http://www.iausofa.org/2008_0301/sofa/manual.pdf
+
+We can use IERS table class provided by astropy. I'm starting by implementing the frames below with the IERS 2010 conventions. I've listed the erfa functions that can be used.
+
+<table>
+  <tr>
+    <th>Frame</th>
+    <th>IERS Conventions</th>
+    <th>useful erfa functions</th>
+  </tr>
+  <tr>
+    <td>EME2000</td>
+    <td>–</td>
+    <td>bi00</td>
+  </tr>
+  <tr>
+    <td rowspan="3">MOD</td>
+    <td>1996</td>
+    <td>bp00, obl80</td>
+  </tr>
+  <tr>
+    <td>2003</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2010</td>
+    <td>obl06, p06e</td>
+  </tr>
+  <tr>
+    <td rowspan="3">CIRF</td>
+    <td>1996</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2003</td>
+    <td>xys00a (deconstructed to bpn2xy, s00, pnm00a to use dx/dy from EOP)</td>
+  </tr>
+  <tr>
+    <td>2010</td>
+    <td>xys06a (deconstructed to bpn2xy, s06, pnm06a to use dx/dy from EOP)</td>
+  </tr>
+</table>
